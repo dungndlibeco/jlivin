@@ -11,3 +11,6 @@ jlivin-migration-private*.json
 *.tsbuildinfo
 Dockerfile
 docker-compose.yml
+docs
+README*.md
+update.bat

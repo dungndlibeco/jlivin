@@ -1,6 +1,6 @@
 # Jlivin — Cloudflare Workers + Supabase
 
-Xem [README-CLOUDFLARE.md](README-CLOUDFLARE.md) để triển khai và kiểm thử Cloudflare. Thông tin bên dưới là lịch sử bản Next.js/Vercel trước đây, không phải trạng thái triển khai Cloudflare.
+Xem [README-CLOUDFLARE.md](../README-CLOUDFLARE.md) để triển khai và kiểm thử Cloudflare. Thông tin bên dưới là lịch sử bản Next.js/Vercel trước đây, không phải trạng thái triển khai Cloudflare.
 
 # Jlivin — Vercel Preview + Supabase OTP
 
@@ -23,8 +23,8 @@ Bản Next.js độc lập đã triển khai thử nghiệm trên Vercel Preview
 - Bật Google trong Authentication > Providers. Tạo OAuth web client trong Google Cloud Console (https://console.cloud.google.com/apis/credentials) cho thương hiệu Jlivin, loại Web application, audience External, quyền email/profile/openid; Authorized redirect URI: `https://dvblfoojtpgrjnzzloze.supabase.co/auth/v1/callback`. Điền OAuth Client ID và Secret trực tiếp tại dashboard Supabase. Không gửi bí mật qua chat. Trong phiên chuẩn bị, Google Cloud Console chưa truy cập được, chưa tạo OAuth client.
 - **SMTP:** Resend, miền gửi riêng `auth.jlivin.com`, email `no-reply@auth.jlivin.com`. Miền đã xác minh; các email gửi thử trước đó đã được xác nhận nhận trong Gmail. SMTP sử dụng host `smtp.resend.com`, port 465 và username `resend`. API key chỉ lưu ở cấu hình SMTP Supabase, không nằm trong mã nguồn.
 - **Mẫu OTP:** Authentication > Emails: Confirm signup, Magic link/sign-in code, Reset password đều sử dụng `{{ .Token }}`, không dùng liên kết magic link làm cơ chế xác thực chính. Giao diện `/auth` hỗ trợ đăng ký, xác minh mã 6 chữ số, đăng nhập bằng OTP hoặc mật khẩu và khôi phục mật khẩu; giới hạn gửi lại 60 giây ở giao diện. Việc xác thực và rate limit thực tế do Supabase xử lý.
-- **Vercel Preview đã triển khai:** https://jlivin-a9ib3m6yl-quangtran201083-1869.vercel.app/auth (trạng thái READY, HTTP 200, trang đăng nhập tải đúng; yêu cầu gửi OTP từ UI đã nhận được email xác nhận mới trong Gmail). Preview vẫn được Deployment Protection bảo vệ.
-- **Authentication > URL Configuration:** Site URL là `https://jlivin-a9ib3m6yl-quangtran201083-1869.vercel.app`; 5 URL chính xác cho `/auth/callback`, callback với next tới trang thành viên và reset, `/auth/confirm`, `/auth/reset` đã lưu trên dashboard. Cập nhật URL cho mỗi deployment mới hoặc domain chính thức.
+- **Vercel Preview đã triển khai:** https://<vercel-preview>/auth (trạng thái READY, HTTP 200, trang đăng nhập tải đúng; yêu cầu gửi OTP từ UI đã nhận được email xác nhận mới trong Gmail). Preview vẫn được Deployment Protection bảo vệ.
+- **Authentication > URL Configuration:** Site URL là `https://<vercel-preview>`; 5 URL chính xác cho `/auth/callback`, callback với next tới trang thành viên và reset, `/auth/confirm`, `/auth/reset` đã lưu trên dashboard. Cập nhật URL cho mỗi deployment mới hoặc domain chính thức.
 - Chưa xác nhận tất cả các bước xác minh mã, đăng ký mới, đăng nhập sau reset và Google OAuth. Không thay đổi domain/DNS hoặc deployment production.
 
 ## 2. Biến môi trường

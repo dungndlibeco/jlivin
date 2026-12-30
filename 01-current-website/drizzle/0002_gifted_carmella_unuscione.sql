@@ -1,1 +1,0 @@
-ALTER TABLE `member_codes` ADD `pending` integer DEFAULT false NOT NULL;
