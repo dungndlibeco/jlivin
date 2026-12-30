@@ -1,0 +1,13 @@
+node_modules
+.next
+.vinext
+.wrangler
+.vercel
+dist
+.git
+.env*
+.dev.vars*
+jlivin-migration-private*.json
+*.tsbuildinfo
+Dockerfile
+docker-compose.yml

@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+jlivin-migration-private*.json
+
+# Cloudflare local credentials/output
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
+.vinext/
+dist/
+.env.local
+.env.*.local
