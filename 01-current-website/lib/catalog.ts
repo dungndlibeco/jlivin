@@ -148,7 +148,7 @@ const joyonTours: Listing[] = [
     "property": "Jexperience",
     "description": "Make a lantern with a local artisan, discover Vietnamese heritage, savour Cao Lau and relax over fresh juice by the river. Finish the evening with a boat ride and a floating candle lantern.",
     "images": [
-      "/media/hoian.png"
+      "/media/hoian.webp"
     ],
     "guests": 15,
     "bedrooms": 0,
@@ -244,8 +244,8 @@ export const initialContent: Content = {
   facebook: "https://web.facebook.com/JLivinvn",
   tiktok: "https://www.tiktok.com/@jlivin.com",
   listings: [
-    {id:"dn7-balcony", category:"stay", title:"One-bedroom Apartment with Balcony", location:"Da Nang", property:"Jlivin · My Khe Beach", description:"Ease into a slower rhythm in An Thuong. A separate bedroom, living area, kitchen and balcony offer room to unwind after a day at the beach or working remotely.", images:[saltwalkCover,"/media/balcony.png","/media/living.png","/media/kitchen.webp","/media/bedroom.png"], guests: 3, bedrooms:1, price:"", features:["Private kitchen","Separate living area","Balcony","Air conditioning"],tags:["Near the beach","Balcony","Weekly stays"],published:true,note:"DN7 • 133 Ba Huyen Thanh Quan. Confirm exact unit and occupancy with our team."},
-    {id:"dn7-one-bed", category:"stay", title:"One-bedroom Apartment with Window", location:"Da Nang", property:"Jlivin · My Khe Beach", description:"A comfortable one-bedroom apartment for travellers who want the flexibility of their own space. Make breakfast, explore the neighbourhood and return to your own little home.", images:["/media/bedroom.png","/media/living.png","/media/kitchen.webp"], guests:2, bedrooms:1, price:"",features:["Private kitchen","Air conditioning","Living area"],tags:["Near the beach","Weekly stays"],published:true,note:"DN7 • Representative apartment photography. Exact layout and features vary by unit."},
+    {id:"dn7-balcony", category:"stay", title:"One-bedroom Apartment with Balcony", location:"Da Nang", property:"Jlivin · My Khe Beach", description:"Ease into a slower rhythm in An Thuong. A separate bedroom, living area, kitchen and balcony offer room to unwind after a day at the beach or working remotely.", images:[saltwalkCover,"/media/balcony.webp","/media/living.webp","/media/kitchen.webp","/media/bedroom.webp"], guests: 3, bedrooms:1, price:"", features:["Private kitchen","Separate living area","Balcony","Air conditioning"],tags:["Near the beach","Balcony","Weekly stays"],published:true,note:"DN7 • 133 Ba Huyen Thanh Quan. Confirm exact unit and occupancy with our team."},
+    {id:"dn7-one-bed", category:"stay", title:"One-bedroom Apartment with Window", location:"Da Nang", property:"Jlivin · My Khe Beach", description:"A comfortable one-bedroom apartment for travellers who want the flexibility of their own space. Make breakfast, explore the neighbourhood and return to your own little home.", images:["/media/bedroom.webp","/media/living.webp","/media/kitchen.webp"], guests:2, bedrooms:1, price:"",features:["Private kitchen","Air conditioning","Living area"],tags:["Near the beach","Weekly stays"],published:true,note:"DN7 • Representative apartment photography. Exact layout and features vary by unit."},
     {id:"dn1-deluxe-double",category:"stay",title:"Deluxe Double Room",location:"Da Nang",property:"Jlivin · An Thuong",description:"A welcoming hotel room with a queen bed in An Thuong. Unwind in comfort after exploring Da Nang.",images:["/media/dn1-deluxe-double.webp","/media/dn1-deluxe-double-plan.webp"],guests:2,bedrooms:1,price:"",features:["Queen bed","Private bathroom","Air conditioning","Free Wi-Fi"],tags:["Near the beach"],published:true,note:"DN1 • 03 An Thuong 32. Room photos from the An Thuong Living Agoda gallery. Confirm exact room and availability with our team."},
     {id:"dn1-family-suite-bathtub",category:"stay",title:"Family Suite with Bathtub",location:"Da Nang",property:"Jlivin · An Thuong",description:"A family suite in An Thuong with two double beds and a bathtub for relaxing after a day by the beach.",images:["/media/dn1-family-suite-1.webp","/media/dn1-family-suite-2.webp"],guests:4,bedrooms:1,price:"",features:["Two double beds","Bathtub","Private bathroom","Air conditioning","Free Wi-Fi"],tags:["Near the beach","For families"],published:true,note:"DN1 • 03 An Thuong 32. Room photos from the An Thuong Living Agoda gallery. Confirm exact room and availability with our team."},
     {id:"ha8-an-bang",category:"stay",title:"Terrace Studio",location:"Hoi An",property:"Jlivin · An Bang Beach",description:"A warm, colourful studio with a private terrace and kitchenette. Take your time over coffee before heading out to explore An Bang Beach and Hoi An.",images:["/media/ha8-terrace-1.jpg","/media/ha8-terrace-2.jpg","/media/ha8-terrace-3.jpg","/media/ha8-terrace-4.jpg"],guests:2,bedrooms:0,price:"",features:["Terrace","Kitchenette","Air conditioning"],tags:["Near the beach","Weekly stays"],published:true,note:"HA8 • Photos from La Alba Beach Villa. Confirm exact unit and availability with our team."},
@@ -273,15 +273,18 @@ const capitalizeBrand = (value: string) => value
   .replace(/\s*[·•|–-]\s*JoyOn Signature(?: Tour Company)?/gi, "")
   .replace(/JoyOn Signature(?: Tour Company)?/gi, "")
   .trim();
+// Saved content may still point at the heavy PNGs; serve their WebP versions instead.
+const lightImage = (url: string) => url.replace(/^\/media\/(hoian|living|balcony|bedroom)\.png$/, "/media/$1.webp");
 function capitalizeCatalog(content: Content): Content {
   return {
     ...content,
+    heroImage: lightImage(content.heroImage),
     heroTitle: capitalizeBrand(content.heroTitle),
     heroSubtitle: capitalizeBrand(content.heroSubtitle),
     intro: capitalizeBrand(content.intro),
     memberOffer: content.memberOffer===undefined?undefined:capitalizeBrand(content.memberOffer),
     listings: content.listings.map(item => ({
-      ...item, title: capitalizeBrand(item.title), location: capitalizeBrand(item.location),
+      ...item, images: item.images.map(lightImage), title: capitalizeBrand(item.title), location: capitalizeBrand(item.location),
       property: capitalizeBrand(item.property), description: capitalizeBrand(item.description),
       price: capitalizeBrand(item.price), note: capitalizeBrand(item.note),
       features: item.features.map(capitalizeBrand), tags: item.tags.map(capitalizeBrand),
