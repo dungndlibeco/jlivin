@@ -28,7 +28,6 @@
       ]
     },
     "types": [
-      "@cloudflare/workers-types",
       "node"
     ]
   },
@@ -41,13 +40,6 @@
     "**/*.mts"
   ],
   "exclude": [
-    "node_modules",
-    "examples",
-    "dist",
-    ".vinext",
-    ".wrangler",
-    ".sites-runtime",
-    "outputs",
-    "work"
+    "node_modules"
   ]
 }

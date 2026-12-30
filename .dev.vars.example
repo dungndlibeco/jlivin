@@ -1,4 +1,0 @@
-# Copy to .dev.vars locally; on Workers use Secrets & Variables.
-SUPABASE_SECRET_KEY=
-ADMIN_EMAILS=
-ADMIN_ACCESS_KEY=

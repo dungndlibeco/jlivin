@@ -1,11 +1,6 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-if not exist ".env" (
-  echo [ERROR] Missing .env - copy .env.example to .env and fill it in first.
-  pause
-  exit /b 1
-)
 rem Keep everything below in one block: cmd reads it fully before running,
 rem so git pull can safely replace this file while it is running.
 (

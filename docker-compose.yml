@@ -1,14 +1,16 @@
-# Requires a .env file next to this one: copy .env.example to .env and fill it in.
 services:
   web:
-    build:
-      context: .
-      args:
-        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:?copy .env.example to .env first}
-        NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:?copy .env.example to .env first}
-        NEXT_PUBLIC_GOOGLE_AUTH_ENABLED: ${NEXT_PUBLIC_GOOGLE_AUTH_ENABLED:-false}
+    build: .
     image: jlivin-web
-    env_file: .env
+    environment:
+      # Read from the optional .env file next to this one; /admin stays locked while empty.
+      ADMIN_ACCESS_KEY: ${ADMIN_ACCESS_KEY:-}
     ports:
       - "4567:4567"
+    volumes:
+      # SQLite database and uploaded photos; survives rebuilds.
+      - jlivin-data:/app/data
     restart: unless-stopped
+volumes:
+  jlivin-data:
+    name: jlivin-data

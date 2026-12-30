@@ -1,30 +1,40 @@
 # Jlivin
 
-Website Jlivin (Next.js), dữ liệu và đăng nhập dùng Supabase, chạy bằng Docker ở cổng 4567. Trang quản trị: `/admin`.
+Website Jlivin (Next.js), chạy bằng Docker ở cổng 4567. Dữ liệu lưu bằng SQLite ngay trên máy chủ, không cần dịch vụ ngoài.
 
 ## Chạy lần đầu
 
 ```sh
 git clone https://github.com/dungndlibeco/jlivin.git
 cd jlivin
-cp .env.example .env   # rồi điền SUPABASE_SECRET_KEY, ADMIN_EMAILS, ADMIN_ACCESS_KEY
 docker compose up -d --build
 ```
 
-- Mở `http://<ip-máy-chủ>:4567`, hoặc trỏ Cloudflare Tunnel về `http://localhost:4567`.
-- Để trống 3 khóa trên thì web vẫn chạy với danh mục có sẵn trong code, nhưng không dùng được trang quản trị và mã thành viên.
-- Đăng nhập trang quản trị cần HTTPS (Cloudflare Tunnel đã có sẵn).
-- Thêm `https://<tên-miền>/auth/callback` vào Redirect URLs của Supabase.
-- File `.env` không được commit.
+Mở `http://<ip-máy-chủ>:4567`, hoặc trỏ Cloudflare Tunnel về `http://localhost:4567`.
+
+## Trang quản trị `/admin`
+
+Tạo file `.env` trong thư mục này với một dòng, rồi chạy `docker compose up -d`:
+
+```
+ADMIN_ACCESS_KEY=mat-khau-quan-tri-cua-ban
+```
+
+Chưa đặt mật khẩu thì web vẫn chạy, chỉ trang quản trị bị khóa. File `.env` không được commit.
 
 ## Cập nhật
 
 - Windows: chạy `update.bat`.
 - Linux: `git pull --ff-only && docker compose up -d --build`
 
-Đổi biến `NEXT_PUBLIC_*` thì phải build lại; đổi các biến còn lại chỉ cần `docker compose up -d`.
+## Dữ liệu và sao lưu
 
-## Tài liệu khác
+Nội dung, tài khoản, mã thành viên và ảnh tải lên nằm trong volume Docker `jlivin-data`, không mất khi cập nhật. **Không chạy `docker compose down -v`** vì lệnh đó xóa toàn bộ dữ liệu.
 
-- [README-CLOUDFLARE.md](README-CLOUDFLARE.md): cách deploy lên Cloudflare Workers, không cần khi chạy Docker.
-- [docs/lich-su-supabase.md](docs/lich-su-supabase.md): ghi chú cấu hình Supabase, email OTP và dữ liệu.
+```sh
+docker compose stop
+docker compose cp web:/app/data ./data
+docker compose start
+```
+
+Khách đăng nhập bằng email và mật khẩu; email không được xác minh. Khách quên mật khẩu thì vào `/admin` → Thành viên → Cấp mật khẩu mới.
