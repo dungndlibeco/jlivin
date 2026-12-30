@@ -1,0 +1,564 @@
+{
+  "catalogRevision": 8,
+  "heroTitle": "Make yourself\nat home.",
+  "heroSubtitle": "Thoughtful apartments, flexible workdays and authentic local experiences. Stay a little longer in Vietnam.",
+  "heroImage": "/media/saltwalk-bedroom-cover.webp",
+  "intro": "A place to settle in. A community to connect with. A new city to call your own.",
+  "hotline": "0961932532",
+  "whatsapp": "84961932532",
+  "zalo": "0961932532",
+  "instagram": "https://www.instagram.com/jlivinvn/",
+  "facebook": "https://web.facebook.com/JLivinvn",
+  "tiktok": "https://www.tiktok.com/@jlivin.com",
+  "listings": [
+    {
+      "id": "dn7-balcony",
+      "category": "stay",
+      "title": "One-bedroom Apartment with Balcony",
+      "location": "Da Nang",
+      "property": "Jlivin · My Khe Beach",
+      "description": "Ease into a slower rhythm in An Thuong. A separate bedroom, living area, kitchen and balcony offer room to unwind after a day at the beach or working remotely.",
+      "images": [
+        "/media/saltwalk-bedroom-cover.webp",
+        "/media/004da754-234a-4f0c-a431-1cc5d6dd3417.webp",
+        "/media/kitchen.webp",
+        "/media/balcony.png",
+        "/media/living.png",
+        "/media/4d998827-97d9-401a-9bb6-60028fee9518.webp",
+        "/media/bedroom.png"
+      ],
+      "guests": 3,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Private kitchen",
+        "Separate living area",
+        "Balcony",
+        "Air conditioning"
+      ],
+      "tags": [
+        "Near the beach",
+        "Balcony",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "Jlivin • 133 Ba Huyen Thanh Quan. Confirm exact unit and occupancy with our team."
+    },
+    {
+      "id": "dn7-one-bed",
+      "category": "stay",
+      "title": "One-bedroom Apartment with Window",
+      "location": "Da Nang",
+      "property": "Jlivin · My Khe Beach",
+      "description": "A comfortable one-bedroom apartment for travellers who want the flexibility of their own space. Make breakfast, explore the neighbourhood and return to your own little home.",
+      "images": [
+        "/media/2c2d840a-5fed-4672-a69c-83e64b7a2381.webp",
+        "/media/851a8143-a3f6-4ee2-b239-9d7ed3e319d8.webp",
+        "/media/ba18d76b-82a5-447a-9b3b-43cbb1ecbe28.webp",
+        "/media/c4840123-e1d7-4dc3-8862-4706e2b5ece8.webp",
+        "/media/29b3b230-8b9d-48e9-8c30-56082d75b26b.webp",
+        "/media/8826992d-8ce9-45f7-bed0-3127ec53891d.webp",
+        "/media/66b50fc4-44eb-4fac-9584-43f27b033cde.webp"
+      ],
+      "guests": 3,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Private kitchen",
+        "Air conditioning",
+        "Living area"
+      ],
+      "tags": [
+        "Near the beach",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "Jlivin • Representative apartment photography. Exact layout and features vary by unit."
+    },
+    {
+      "id": "dn1-deluxe-double",
+      "category": "stay",
+      "title": "Deluxe Double Room",
+      "location": "Da Nang",
+      "property": "Jlivin · An Thuong",
+      "description": "A welcoming hotel room with a queen bed in An Thuong. Unwind in comfort after exploring Da Nang.",
+      "images": [
+        "/media/7f77d367-80b1-426a-a9d2-cca181157d7a.webp",
+        "/media/dn1-deluxe-double-plan.webp",
+        "/media/a1ff0982-ed04-4d7a-beba-610f9b12da8d.webp"
+      ],
+      "guests": 2,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Queen bed",
+        "Private bathroom",
+        "Air conditioning",
+        "Free Wi-Fi"
+      ],
+      "tags": [
+        "Near the beach"
+      ],
+      "published": true,
+      "note": "DN1 • 03 An Thuong 32. Room photos from the An Thuong Living Agoda gallery. Confirm exact room and availability with our team."
+    },
+    {
+      "id": "dn1-family-suite-bathtub",
+      "category": "stay",
+      "title": "Family Suite with Bathtub",
+      "location": "Da Nang",
+      "property": "Jlivin · An Thuong",
+      "description": "A family suite in An Thuong with two double beds and a bathtub for relaxing after a day by the beach.",
+      "images": [
+        "/media/fb367865-0559-4e8c-a474-906bd5e510f7.webp",
+        "/media/d2a1c74e-854f-4dac-b94c-69467317ba30.webp",
+        "/media/79733e45-d72c-490c-88d7-6cbc91242453.webp",
+        "/media/55d98447-ce12-4db3-a2f3-c52f7977f782.webp",
+        "/media/dn1-family-suite-1.webp"
+      ],
+      "guests": 4,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Two double beds",
+        "Bathtub",
+        "Private bathroom",
+        "Air conditioning",
+        "Free Wi-Fi"
+      ],
+      "tags": [
+        "Near the beach",
+        "For families"
+      ],
+      "published": true,
+      "note": "DN1 • 03 An Thuong 32. Room photos from the An Thuong Living Agoda gallery. Confirm exact room and availability with our team."
+    },
+    {
+      "id": "ha8-an-bang",
+      "category": "stay",
+      "title": "Deluxe Studio with Terrace",
+      "location": "Hoi An",
+      "property": "Jlivin · An Bang Beach",
+      "description": "A warm, colourful studio with a private terrace and kitchenette. Take your time over coffee before heading out to explore An Bang Beach and Hoi An.",
+      "images": [
+        "/media/f7996eb2-2e10-40a4-b87f-f8ed378a7773.webp",
+        "/media/ha8-terrace-1.jpg",
+        "/media/1fa643ad-f872-4c4f-b8b0-f4903d6cde5e.webp",
+        "/media/ha8-terrace-4.jpg",
+        "/media/ha8-terrace-2.jpg",
+        "/media/ha8-terrace-3.jpg",
+        "/media/85189a5e-7325-400b-b297-97e95cace072.webp",
+        "/media/c75fb739-5136-485d-a258-86bc0fc7f67b.webp",
+        "/media/3ae0f0e0-72e6-4f7c-9440-f96c843f01e8.webp"
+      ],
+      "guests": 2,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Terrace",
+        "Kitchenette",
+        "Air conditioning"
+      ],
+      "tags": [
+        "Near the beach",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "HA8 • Photos from La Alba Beach Villa. Confirm exact unit and availability with our team."
+    },
+    {
+      "id": "ha8-balcony-studio",
+      "category": "stay",
+      "title": "Deluxe Studio with Balcony",
+      "location": "Hoi An",
+      "property": "Jlivin · An Bang Beach",
+      "description": "A relaxed studio with a balcony and kitchenette, perfect for a coastal getaway or a longer stay in Hoi An.",
+      "images": [
+        "/media/98883beb-e447-4741-bc42-3d66ef0bd847.webp",
+        "/media/ha8-balcony-2.jpg",
+        "/media/ea74d818-83ce-4bcb-938c-2908bfbe5da5.webp",
+        "/media/ha8-balcony-3.jpg",
+        "/media/ha8-balcony-1.jpg",
+        "/media/a5311384-e5a8-4881-adf7-f1df02b8e7ed.webp",
+        "/media/23531eb9-dd9c-4eac-bc0d-d1bf3ac00741.webp",
+        "/media/28c111e5-c176-4981-bda6-e697eeac458c.webp",
+        "/media/0c126dd0-09d3-48bf-908a-bbb87cc521a3.webp",
+        "/media/118e3e93-2875-47eb-b451-2c8d999b3d95.webp",
+        "/media/8b689466-cddd-44a5-961e-256626c5b0ff.webp",
+        "/media/e46f1fd5-90c5-4c3b-aff0-8a82045ea5d5.webp",
+        "/media/b8bc01a0-70f3-4640-bdf4-9b17e381fa03.webp",
+        "/media/01c314a9-98cf-4da1-994a-00ecdccd9311.webp",
+        "/media/771e6cb4-df47-4912-8145-9b3565184156.webp",
+        "/media/6e5dfcdd-6b03-4ac5-9204-ca970da708fb.webp",
+        "/media/7893967c-818b-4121-b0c6-6d638366f69e.webp"
+      ],
+      "guests": 2,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Balcony",
+        "Kitchenette",
+        "Air conditioning"
+      ],
+      "tags": [
+        "Near the beach",
+        "Balcony",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "HA8 • Photos from La Alba Beach Villa. Confirm exact unit and availability with our team."
+    },
+    {
+      "id": "ha8-balcony-family-studio",
+      "category": "stay",
+      "title": "Family Studio with Balcony",
+      "location": "Hoi An",
+      "property": "Jlivin · An Bang Beach",
+      "description": "A spacious family studio with a balcony and flexible space to unwind together after a day by the beach.",
+      "images": [
+        "/media/b07e1908-562b-4fb0-acd2-68ebdd0a2900.webp",
+        "/media/ha8-family-1.jpg",
+        "/media/ha8-family-2.jpg",
+        "/media/436c8a83-62e6-4e24-901e-51f52e63574d.webp",
+        "/media/836ff2a7-9cb1-4702-a54d-5e500bddb48b.webp",
+        "/media/ha8-family-4.jpg",
+        "/media/0ab5ea0a-be75-4577-8bbd-2f289a791732.webp",
+        "/media/eb07bc2b-d280-44e3-b6ab-194427029dcb.webp",
+        "/media/ha8-family-5.jpg",
+        "/media/ha8-family-3.jpg",
+        "/media/8eebc1a8-fdbb-4850-b569-b54acc32a37d.webp",
+        "/media/20fed70c-358e-41f1-93f3-93e8b90e8dfd.webp",
+        "/media/3d427496-ed7e-40d4-8297-e328ef569982.webp",
+        "/media/b0296f55-82a3-41da-9bbc-c24d9b6945b5.webp"
+      ],
+      "guests": 4,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Balcony",
+        "Family studio",
+        "Air conditioning"
+      ],
+      "tags": [
+        "Near the beach",
+        "Balcony",
+        "For families",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "HA8 • Representative family studio photos from La Alba Beach Villa’s family/duplex studio album. Please confirm the exact layout with our team."
+    },
+    {
+      "id": "hcm-airport",
+      "category": "stay",
+      "title": "One-bedroom Apartment with City View",
+      "location": "Ho Chi Minh City",
+      "property": "Jlivin · Airport",
+      "description": "A one-bedroom apartment with a city-view balcony near Tan Son Nhat Airport. Enjoy your own kitchen and living space while exploring Ho Chi Minh City.",
+      "images": [
+        "/media/97091269-8a5f-4455-847d-db52231668e9.webp",
+        "/media/airport-city-1.jpg",
+        "/media/airport-city-2.jpg",
+        "/media/airport-shared-2.jpg",
+        "/media/27959541-96d7-46a1-8439-e845acdad724.webp",
+        "/media/dbe2a12c-e75b-4522-83e7-82d4bf665299.webp",
+        "/media/c4bd4403-a8c6-4675-a5c4-5120a2bd8f57.webp"
+      ],
+      "guests": 2,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "City view",
+        "Balcony",
+        "Separate bedroom",
+        "Private kitchen",
+        "Air conditioning"
+      ],
+      "tags": [
+        "Balcony",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "18E Cong Hoa • City view cover photo and representative property/amenity photos from S LIVIN Airport Apartment. Confirm exact layout and amenities with our team."
+    },
+    {
+      "id": "hcm-airport-pool",
+      "category": "stay",
+      "title": "One-bedroom Apartment with Pool View",
+      "location": "Ho Chi Minh City",
+      "property": "Jlivin · Airport",
+      "description": "A one-bedroom apartment with a pool-view balcony, kitchen and living space near Tan Son Nhat Airport. A comfortable base for a short trip or extended stay.",
+      "images": [
+        "/media/a253da5e-7eac-4a1f-b327-ad1423e7786f.webp",
+        "/media/45ca3689-641c-4f61-9c2e-5696c863a38f.webp",
+        "/media/airport-pool-1.jpg",
+        "/media/airport-pool-2.jpg",
+        "/media/airport-pool-3.jpg",
+        "/media/airport-pool-4.jpg"
+      ],
+      "guests": 2,
+      "bedrooms": 1,
+      "price": "",
+      "features": [
+        "Pool view",
+        "Balcony",
+        "Separate bedroom",
+        "Private kitchen",
+        "Air conditioning"
+      ],
+      "tags": [
+        "Balcony",
+        "Weekly stays"
+      ],
+      "published": true,
+      "note": "18E Cong Hoa • Representative photos from the S LIVIN Airport Apartment property gallery, including the shared pool. Please confirm the exact unit, view and amenities with our team."
+    },
+    {
+      "id": "jwork",
+      "category": "work",
+      "title": "Coworking & coffee",
+      "location": "Da Nang",
+      "property": "Jwork",
+      "description": "A planned coworking space with shared desks and a coffee, tea and water counter for focused work and community. Coming soon.",
+      "images": [
+        "/media/jwork-coworking-concept.webp"
+      ],
+      "guests": 20,
+      "bedrooms": 0,
+      "price": "",
+      "features": [
+        "Coworking concept",
+        "Coffee, tea & water",
+        "Community"
+      ],
+      "tags": [
+        "Work remotely"
+      ],
+      "published": true,
+      "note": "Coming soon • Concept illustration, not an actual operating workspace. Contact us for launch updates."
+    },
+    {
+      "id": "gyg-1165977",
+      "category": "experience",
+      "title": "Hoi An Countryside Craft Villages Bike Tour | Joyful & Safe",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Cycle easy countryside lanes past rice paddies, rivers and village homes. Meet local craftspeople and discover mat weaving, woodworking, noodle making and ancestral temples with a local guide.",
+      "images": [
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D395%2Cheight%3D400%2Cdpr%3D2/tour_img/bc899576df006eddfdbe3e564ab525dcb5b938b184eeb587c6e6075eb67524c4.jpeg",
+        "/media/c586b152-27c8-47f3-b513-d9e1b9d49d34.webp",
+        "/media/0db05977-d025-4936-9f5c-c57a3f6fc454.webp",
+        "/media/0598c941-269b-4d92-8886-9b10b4569356.webp",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D195%2Cheight%3D195%2Cdpr%3D2/tour_img/a295b80c1a34a881b951e69c7b220f61f53c23cad8b2afd12aa54d21790093f3.jpeg",
+        "/media/9ea74440-d7da-47a4-b5a4-c08c8f3b1bd0.webp"
+      ],
+      "guests": 15,
+      "bedrooms": 0,
+      "price": "From $28 / person",
+      "features": [
+        "Approximately 10 km of mostly flat cycling",
+        "Bicycle and helmet",
+        "English-speaking guide",
+        "Hotel pickup and drop-off",
+        "Small group, up to 15"
+      ],
+      "tags": [
+        "Outdoor & nature",
+        "Culture",
+        "Food & craft"
+      ],
+      "published": true,
+      "note": "Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "4 hours",
+      "bookingUrl": "https://www.getyourguide.com/hoi-an-l831/hidden-craft-villages-hoi-an-countryside-bike-experience-t1165977/"
+    },
+    {
+      "id": "gyg-1164089",
+      "category": "experience",
+      "title": "Hoi An Lantern Alley Food & Story Walk | Joyful & Safe Night",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Explore Hoi An after dark with a local guide, stopping at family-run eateries and the night market. Sample more than eight dishes, enjoy local tea, and set a lantern afloat on the Hoai River.",
+      "images": [
+        "/media/joyon-lantern-food.jpg"
+      ],
+      "guests": 15,
+      "bedrooms": 0,
+      "price": "From $28 / person",
+      "features": [
+        "8+ local dishes and drinks",
+        "English-speaking guide",
+        "Lantern release",
+        "One-way pickup",
+        "Small group, up to 15"
+      ],
+      "tags": [
+        "Food & craft",
+        "Culture",
+        "Night experiences"
+      ],
+      "published": true,
+      "note": "Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "3 hours",
+      "bookingUrl": "https://www.getyourguide.com/hoi-an-l831/hoi-an-lantern-alley-food-story-walk-t1164089/"
+    },
+    {
+      "id": "gyg-1203012",
+      "category": "experience",
+      "title": "Tra Que – World’s Best Village Tour | Joyful & Safe",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Meet the farmers of Tra Que, try traditional gardening and taste local produce. Discover Chuc Thanh Pagoda, the Nguyen Van Dien tomb and the creative Cui Lu workshop that gives reclaimed flood-damaged wood a second life.",
+      "images": [
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D620%2Cheight%3D400%2Cdpr%3D1/tour_img/047b141cdf8599ebc96e874cd243fc69694b25c61ed5854cf5632a6137ed8a05.jpg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D300%2Cheight%3D400%2Cdpr%3D1/tour_img/f6935b905c32a6a78975c6b87132052f971df1f391074cd1a09c9a3591194390.jpg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D300%2Cheight%3D195%2Cdpr%3D1/tour_img/1b601bd7af32c213daf42a0086430b93835b0d8cdf9ac985ac0ba5bf4952071e.jpg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D300%2Cheight%3D195%2Cdpr%3D1/tour_img/49d85f450f728d2758d1961256776fe2950cecb5df5643f2fffa575e8d47b5d5.jpg"
+      ],
+      "guests": 15,
+      "bedrooms": 0,
+      "price": "From $40 / person",
+      "features": [
+        "Farming tools and activities",
+        "Food and drinks",
+        "Pagoda and heritage visits",
+        "Reclaimed-wood workshop",
+        "English-speaking guide",
+        "Small group, up to 15"
+      ],
+      "tags": [
+        "Outdoor & nature",
+        "Culture",
+        "Food & craft"
+      ],
+      "published": true,
+      "note": "Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "3.5 hours",
+      "bookingUrl": "https://www.getyourguide.com/hoi-an-l831/hoi-an-tra-que-village-tour-with-farming-food-t1203012/"
+    },
+    {
+      "id": "gyg-1179552",
+      "category": "experience",
+      "title": "Intimate Walking Tour of Hoi An Ancient Town | Joyful & Safe",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Discover the architecture, customs and stories of Hoi An's old streets on a guided walk. Visit historic houses, the Japanese Bridge and assembly halls, pause for tea and explore a handmade card craft.",
+      "images": [
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D620%2Cheight%3D400%2Cdpr%3D1/tour_img/6b37da9d11cfba553ee28b97e9a6341f3d575b199ce0a2b6d79c324798d69337.jpg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D300%2Cheight%3D400%2Cdpr%3D1/tour_img/42dfe8ea98d7304c63868af0b9ae74af3534e288aec05f7ec50e845e5a24d6f8.jpg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D300%2Cheight%3D195%2Cdpr%3D1/tour_img/fad84334ffc3df176468e8dbb0cc65659fe906f7c4f36fb64f5ec6dc95295ce0.jpeg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D300%2Cheight%3D195%2Cdpr%3D1/tour_img/c2e2c8907ba531bfb7619da044ee04fadf94471995ebd18e9cb77d9d93ec7459.jpg"
+      ],
+      "guests": 15,
+      "bedrooms": 0,
+      "price": "From $28 / person",
+      "features": [
+        "English-speaking guide",
+        "Entrance tickets to major attractions",
+        "Tea or refreshment",
+        "Local craft discovery",
+        "Small group, up to 15"
+      ],
+      "tags": [
+        "Culture",
+        "Food & craft"
+      ],
+      "published": true,
+      "note": "Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "3.5 hours",
+      "bookingUrl": "https://www.getyourguide.com/hoi-an-l831/hoi-an-culture-architecture-walking-tour-t1179552/"
+    },
+    {
+      "id": "gyg-1201434",
+      "category": "experience",
+      "title": "Lantern-Making Class & River Ritual | Joyful & Safe Night",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Make a lantern with a local artisan, discover Vietnamese heritage, savour Cao Lau and relax over fresh juice by the river. Finish the evening with a boat ride and a floating candle lantern.",
+      "images": [
+        "/media/hoian.png"
+      ],
+      "guests": 15,
+      "bedrooms": 0,
+      "price": "From $33 / person",
+      "features": [
+        "Lantern workshop and materials",
+        "Cao Lau dinner",
+        "Riverside fresh juice",
+        "Boat ride and candle lantern",
+        "English-speaking host",
+        "Small group, up to 15"
+      ],
+      "tags": [
+        "Food & craft",
+        "Culture",
+        "Night experiences"
+      ],
+      "published": true,
+      "note": "Illustrative Hoi An destination image; see the booking page for the actual tour gallery. Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "3 hours",
+      "bookingUrl": "https://www.getyourguide.com/hoi-an-l831/lantern-making-class-river-ritual-joyful-safe-night-t1201434/"
+    },
+    {
+      "id": "gyg-1206466",
+      "category": "experience",
+      "title": "Thanh Ha: 500-Year Pottery Village by River | Joyful & Safe",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Travel to Thanh Ha by boat or car, meet local potters, shape a bowl or cup on a traditional wheel and create colourful folk-art figures. Explore the Pottery Museum and Terracotta Park with your guide.",
+      "images": [
+        "/media/joyon-thanh-ha-destination.jpg"
+      ],
+      "guests": 1,
+      "bedrooms": 0,
+      "price": "From $48 / person",
+      "features": [
+        "Transport to and from Thanh Ha",
+        "Pottery-wheel experience",
+        "Folk-art materials",
+        "Entrance tickets",
+        "English-speaking guide"
+      ],
+      "tags": [
+        "Food & craft",
+        "Culture"
+      ],
+      "published": true,
+      "note": "Destination photo: Hoi An World Heritage (Thanh Ha Pottery Village); not an actual tour photo. Confirm group size on GetYourGuide. Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "4 hours",
+      "bookingUrl": "https://www.getyourguide.com/thanh-ha-pottery-village-l125353/hoi-an-pottery-folk-art-workshop-at-thanh-ha-village-t1206466/"
+    },
+    {
+      "id": "gyg-1244204",
+      "category": "experience",
+      "title": "Hoi An: Farm, Coffee, and Lantern-Making Tour",
+      "location": "Hoi An",
+      "property": "Jexperience",
+      "description": "Spend a hands-on morning in the countryside: learn how bean sprouts grow, experience rural duck farming, discover Vietnamese phin coffee and make your own Hoi An lantern. The advertised itinerary also includes a water buffalo experience.",
+      "images": [
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D395%2Cheight%3D400%2Cdpr%3D2/tour_img/4416963a07a2961c1b47b507cf9aff1ff702f22e2a4bdcb6666504fa9391c636.jpg",
+        "https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D195%2Cheight%3D195%2Cdpr%3D2/tour_img/cc71905e62f37c4c0edf5a39dedf249b540c51fe33340e80450306f619930f56.jpg"
+      ],
+      "guests": 15,
+      "bedrooms": 0,
+      "price": "From $40 / person",
+      "features": [
+        "Lantern workshop and materials",
+        "Vietnamese coffee class",
+        "Farm activities",
+        "Water buffalo experience",
+        "English-speaking guide",
+        "Small group, up to 15"
+      ],
+      "tags": [
+        "Food & craft",
+        "Outdoor & nature",
+        "Culture"
+      ],
+      "published": true,
+      "note": "Listed starting price is a GetYourGuide reference; confirm final price, dates and inclusions on the booking page.",
+      "duration": "3.5 hours",
+      "bookingUrl": "https://www.getyourguide.com/hoi-an-l831/hoi-an-farm-coffee-and-lantern-making-tour-t1244204/"
+    }
+  ]
+}
