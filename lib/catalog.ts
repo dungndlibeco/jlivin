@@ -235,10 +235,10 @@ const joyonTours: Listing[] = [
 ];
 export const initialContent: Content = {
   catalogRevision: 8,
-  heroTitle: "Make yourself\nat home.",
+  heroTitle: "Make yourself\nat home",
   heroSubtitle: "Thoughtful apartments, flexible workdays and authentic local experiences. Stay a little longer in Vietnam.",
   heroImage: saltwalkCover,
-  intro: "A place to settle in. A community to connect with. A new city to call your own.",
+  intro: "A place to settle in, a community to connect with and a new city to call your own",
   hotline: "0961932532", whatsapp: "84961932532", zalo: "0961932532",
   instagram: "https://www.instagram.com/jlivinvn/",
   facebook: "https://web.facebook.com/JLivinvn",
@@ -275,13 +275,19 @@ const capitalizeBrand = (value: string) => value
   .trim();
 // Saved content may still point at the heavy PNGs; serve their WebP versions instead.
 const lightImage = (url: string) => url.replace(/^\/media\/(hoian|living|balcony|bedroom)\.png$/, "/media/$1.webp");
+// Content saved before these defaults were reworded still carries the old text.
+const reworded: Record<string,string> = {
+  "Make yourself\nat home.": "Make yourself\nat home",
+  "A place to settle in. A community to connect with. A new city to call your own.": "A place to settle in, a community to connect with and a new city to call your own",
+};
+const currentCopy = (value: string) => reworded[value] ?? value;
 function capitalizeCatalog(content: Content): Content {
   return {
     ...content,
     heroImage: lightImage(content.heroImage),
-    heroTitle: capitalizeBrand(content.heroTitle),
+    heroTitle: capitalizeBrand(currentCopy(content.heroTitle)),
     heroSubtitle: capitalizeBrand(content.heroSubtitle),
-    intro: capitalizeBrand(content.intro),
+    intro: capitalizeBrand(currentCopy(content.intro)),
     memberOffer: content.memberOffer===undefined?undefined:capitalizeBrand(content.memberOffer),
     listings: content.listings.map(item => ({
       ...item, images: item.images.map(lightImage), title: capitalizeBrand(item.title), location: capitalizeBrand(item.location),

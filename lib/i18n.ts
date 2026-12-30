@@ -37,7 +37,7 @@ Continue exploring§Tiếp tục khám phá§계속 둘러보기§Continuer à e
 Something went wrong. Please try again.§Có lỗi xảy ra. Vui lòng thử lại.§문제가 발생했습니다. 다시 시도해 주세요.§Une erreur est survenue. Réessayez.§Произошла ошибка. Попробуйте снова.§出现问题，请重试。
 Loading…§Đang tải…§불러오는 중…§Chargement…§Загрузка…§加载中…
 Partner with Jlivin§Hợp tác cùng Jlivin§Jlivin과 함께하세요§Devenez partenaire de Jlivin§Станьте партнёром Jlivin§成为 Jlivin 合作伙伴
-Let's grow together.§Cùng nhau phát triển.§함께 성장해요.§Grandissons ensemble.§Давайте расти вместе.§一起成长。
+Let's grow together§Cùng nhau phát triển§함께 성장해요§Grandissons ensemble§Давайте расти вместе§一起成长
 We welcome accommodation owners, travel agencies, local experience creators and business partners.§Chúng tôi chào đón chủ cơ sở lưu trú, đại lý du lịch, nhà cung cấp trải nghiệm và đối tác kinh doanh.§숙박 시설 운영자, 여행사, 현지 체험 제공자 및 사업 파트너를 환영합니다.§Nous accueillons les propriétaires d’hébergements, agences de voyage, créateurs d’expériences et partenaires commerciaux.§Приглашаем владельцев жилья, турагентства, организаторов впечатлений и деловых партнёров.§欢迎住宿业主、旅行社、本地体验服务商及商业伙伴。
 Name§Họ tên§이름§Nom§Имя§姓名
 Company / property§Công ty / cơ sở§회사 / 숙소§Entreprise / établissement§Компания / объект§公司 / 物业
@@ -56,13 +56,13 @@ Menu§Menu§메뉴§Menu§Меню§菜单
 Find your next home§Tìm ngôi nhà tiếp theo của bạn§다음 숙소를 찾아보세요§Trouvez votre prochain chez-vous§Найдите свой новый дом§寻找您的下一个家
 Make work feel good§Làm việc theo cách bạn thích§기분 좋은 업무 공간§Travaillez avec plaisir§Работайте с удовольствием§让工作更舒适
 Discover beyond your stay§Khám phá nhiều hơn kỳ nghỉ§숙박 그 이상의 발견§Découvrez au-delà du séjour§Откройте больше, чем отдых§探索住宿之外的精彩
-Find a stay in Da Nang, Hoi An or Ho Chi Minh City.§Tìm nơi lưu trú tại Đà Nẵng, Hội An hoặc TP. Hồ Chí Minh.§다낭, 호이안 또는 호찌민시에서 숙소를 찾아보세요.§Trouvez un séjour à Da Nang, Hoi An ou Hô Chi Minh-Ville.§Найдите жильё в Дананге, Хойане или Хошимине.§在岘港、会安或胡志明市寻找住宿。
-Flexible spaces for work and connection.§Không gian linh hoạt để làm việc và kết nối.§업무와 교류를 위한 유연한 공간.§Espaces flexibles pour travailler et échanger.§Гибкие пространства для работы и общения.§灵活的工作与社交空间。
-Authentic small-group experiences in Hoi An.§Trải nghiệm nhóm nhỏ chân thực tại Hội An.§호이안 소그룹 현지 체험.§Expériences authentiques en petits groupes à Hoi An.§Аутентичные экскурсии в малых группах в Хойане.§会安地道小团体验。
+Find a stay in Da Nang, Hoi An or Ho Chi Minh City§Tìm nơi lưu trú tại Đà Nẵng, Hội An hoặc TP. Hồ Chí Minh§다낭, 호이안 또는 호찌민시에서 숙소를 찾아보세요§Trouvez un séjour à Da Nang, Hoi An ou Hô Chi Minh-Ville§Найдите жильё в Дананге, Хойане или Хошимине§在岘港、会安或胡志明市寻找住宿
+Flexible spaces for work and connection§Không gian linh hoạt để làm việc và kết nối§업무와 교류를 위한 유연한 공간§Espaces flexibles pour travailler et échanger§Гибкие пространства для работы и общения§灵活的工作与社交空间
+Authentic small-group experiences in Hoi An§Trải nghiệm nhóm nhỏ chân thực tại Hội An§호이안 소그룹 현지 체험§Expériences authentiques en petits groupes à Hoi An§Аутентичные экскурсии в малых группах в Хойане§会安地道小团体验
 LIVE LIKE A LOCAL§SỐNG NHƯ NGƯỜI BẢN ĐỊA§현지인처럼 살아보기§VIVEZ COMME UN LOCAL§ЖИВИТЕ КАК МЕСТНЫЕ§像当地人一样生活
-Make yourself at home.§Cảm thấy như đang ở nhà.§내 집처럼 편안하게.§Faites comme chez vous.§Чувствуйте себя как дома.§宾至如归。
+Make yourself at home§Cảm thấy như đang ở nhà§내 집처럼 편안하게§Faites comme chez vous§Чувствуйте себя как дома§宾至如归
 Thoughtful apartments, flexible workdays and authentic local experiences. Stay a little longer in Vietnam.§Căn hộ tiện nghi, không gian làm việc linh hoạt và trải nghiệm bản địa chân thực. Hãy ở Việt Nam lâu hơn một chút.§편안한 아파트, 유연한 업무 공간, 진정한 현지 체험. 베트남에서 조금 더 머물러 보세요.§Appartements soignés, travail flexible et expériences locales authentiques. Prolongez votre séjour au Vietnam.§Уютные апартаменты, гибкая работа и подлинные местные впечатления. Останьтесь во Вьетнаме подольше.§用心设计的公寓、灵活办公与地道体验。在越南多停留一会儿。
-A place to settle in. A community to connect with. A new city to call your own.§Một nơi để an cư, một cộng đồng để kết nối, một thành phố để gọi là nhà.§머물 공간, 함께할 커뮤니티, 나만의 새 도시.§Un lieu où s’installer, une communauté où se retrouver, une ville à apprivoiser.§Место для жизни, сообщество для общения, новый город, который станет родным.§安顿身心的居所、建立联系的社区、属于您的新城市。
+A place to settle in, a community to connect with and a new city to call your own§Một nơi để an cư, một cộng đồng để kết nối, một thành phố để gọi là nhà§머물 공간, 함께할 커뮤니티, 나만의 새 도시§Un lieu où s’installer, une communauté où se retrouver, une ville à apprivoiser§Место для жизни, сообщество для общения, новый город, который станет родным§安顿身心的居所、建立联系的社区、属于您的新城市
 Explore stays§Khám phá lưu trú§숙소 둘러보기§Explorer les séjours§Посмотреть жильё§探索住宿
 Discover experiences§Khám phá trải nghiệm§체험 둘러보기§Découvrir les expériences§Открыть впечатления§探索体验
 Flexible stays§Lưu trú linh hoạt§유연한 숙박§Séjours flexibles§Гибкие условия§灵活住宿
@@ -80,7 +80,7 @@ Search§Tìm kiếm§검색§Rechercher§Поиск§搜索
 YOUR COLLECTION§BỘ SƯU TẬP§나의 컬렉션§VOTRE COLLECTION§ВАША КОЛЛЕКЦИЯ§您的收藏
 STAY WITH US§LƯU TRÚ CÙNG CHÚNG TÔI§함께 머물기§SÉJOURNEZ CHEZ NOUS§ОСТАНОВИТЕСЬ У НАС§与我们同住
 Your saved favourites§Danh sách yêu thích§저장한 즐겨찾기§Vos favoris§Ваше избранное§您的收藏
-Keep the places you love in one spot.§Lưu những nơi bạn yêu thích tại một chỗ.§마음에 드는 장소를 한곳에 모아보세요.§Gardez vos lieux préférés au même endroit.§Сохраните любимые места в одном списке.§将喜爱的地点集中收藏。
+Keep the places you love in one spot§Lưu những nơi bạn yêu thích tại một chỗ§마음에 드는 장소를 한곳에 모아보세요§Gardez vos lieux préférés au même endroit§Сохраните любимые места в одном списке§将喜爱的地点集中收藏
 Filters§Bộ lọc§필터§Filtres§Фильтры§筛选
 Minimum bedrooms§Số phòng ngủ tối thiểu§최소 침실 수§Nombre minimal de chambres§Минимум спален§最少卧室数
 Any§Bất kỳ§무관§Toutes§Любое§不限
@@ -115,7 +115,7 @@ Two double beds§Hai giường đôi§더블 침대 2개§Deux lits doubles§Д�
 Bathtub§Bồn tắm§욕조§Baignoire§Ванна§浴缸
 Private bathroom§Phòng tắm riêng§전용 욕실§Salle de bain privée§Отдельная ванная§独立浴室
 Free Wi-Fi§Wi-Fi miễn phí§무료 Wi-Fi§Wi-Fi gratuit§Бесплатный Wi-Fi§免费无线网络
-Hotel rooms and serviced apartments for short and longer stays.§Phòng khách sạn và căn hộ dịch vụ cho lưu trú ngắn hoặc dài ngày.§단기 및 장기 숙박을 위한 호텔 객실과 서비스 아파트.§Chambres d’hôtel et appartements avec services pour courts ou longs séjours.§Номера и апартаменты с обслуживанием для кратких и длительных поездок.§适合短住与长住的酒店客房和服务式公寓
+Hotel rooms and serviced apartments for short and longer stays§Phòng khách sạn và căn hộ dịch vụ cho lưu trú ngắn hoặc dài ngày§단기 및 장기 숙박을 위한 호텔 객실과 서비스 아파트§Chambres d’hôtel et appartements avec services pour courts ou longs séjours§Номера и апартаменты с обслуживанием для кратких и длительных поездок§适合短住与长住的酒店客房和服务式公寓
 Studio§Studio§스튜디오§Studio§Студия§开间
 bedroom§phòng ngủ§침실§chambre§спальня§间卧室
 bedrooms§phòng ngủ§침실§chambres§спальни§间卧室
@@ -131,16 +131,16 @@ Tap the heart on an apartment or experience to save it.§Nhấn trái tim để 
 Try a different destination, category or guest count.§Thử điểm đến, danh mục hoặc số khách khác.§다른 목적지, 카테고리 또는 인원을 선택해 보세요.§Essayez une autre destination, catégorie ou taille de groupe.§Попробуйте другое направление, категорию или число гостей.§尝试其他目的地、类别或人数。
 Explore all§Xem tất cả§모두 둘러보기§Tout explorer§Посмотреть всё§查看全部
 The Jlivin way§Phong cách Jlivin§Jlivin의 방식§L’esprit Jlivin§Стиль Jlivin§Jlivin 的生活方式
-Stay your way.§Lưu trú theo cách của bạn.§나만의 방식으로 머물기.§Séjournez à votre façon.§Живите по-своему.§按自己的方式入住。
+Stay your way§Lưu trú theo cách của bạn§나만의 방식으로 머물기§Séjournez à votre façon§Живите по-своему§按自己的方式入住
 Serviced apartments for short and longer stays.§Căn hộ dịch vụ cho kỳ nghỉ ngắn và dài ngày.§단기 및 장기 숙박을 위한 서비스 아파트.§Appartements avec services pour courts et longs séjours.§Апартаменты с сервисом для коротких и долгих поездок.§适合短住与长住的服务式公寓。
 Explore apartments§Khám phá căn hộ§아파트 둘러보기§Explorer les appartements§Посмотреть апартаменты§探索公寓
-Work, coffee and connection in one place.§Làm việc, cà phê và kết nối tại cùng một nơi.§업무, 커피, 교류를 한곳에서.§Travail, café et rencontres au même endroit.§Работа, кофе и общение в одном месте.§工作、咖啡与社交汇聚一处。
+Work, coffee and connection in one place§Làm việc, cà phê và kết nối tại cùng một nơi§업무, 커피, 교류를 한곳에서§Travail, café et rencontres au même endroit§Работа, кофе и общение в одном месте§工作、咖啡与社交汇聚一处
 Discover planned workspaces§Khám phá không gian làm việc sắp ra mắt§준비 중인 업무 공간 둘러보기§Découvrir les espaces en projet§Узнать о будущих пространствах§探索即将推出的办公空间
-Local culture, food, adventure and wellbeing.§Văn hóa, ẩm thực, phiêu lưu và thư giãn bản địa.§현지 문화, 음식, 모험과 웰니스.§Culture locale, cuisine, aventure et bien-être.§Местная культура, кухня, приключения и отдых.§本地文化、美食、探险与康养。
+Local culture, food, adventure and wellbeing§Văn hóa, ẩm thực, phiêu lưu và thư giãn bản địa§현지 문화, 음식, 모험과 웰니스§Culture locale, cuisine, aventure et bien-être§Местная культура, кухня, приключения и отдых§本地文化、美食、探险与康养
 Staying for a week? A month?§Ở một tuần? Một tháng?§일주일? 한 달?§Une semaine ? Un mois ?§На неделю? На месяц?§住一周？还是一个月？
-Tell us what you need and we'll help you find a place that feels right.§Hãy chia sẻ nhu cầu và chúng tôi sẽ giúp bạn tìm nơi phù hợp.§필요한 사항을 알려주시면 알맞은 숙소를 찾아드립니다.§Dites-nous ce dont vous avez besoin, nous trouverons le lieu idéal.§Расскажите о ваших пожеланиях, и мы подберём подходящее место.§告诉我们您的需求，我们将帮您找到合适的居所。
+Tell us what you need and we'll help you find a place that feels right§Hãy chia sẻ nhu cầu và chúng tôi sẽ giúp bạn tìm nơi phù hợp§필요한 사항을 알려주시면 알맞은 숙소를 찾아드립니다§Dites-nous ce dont vous avez besoin, nous trouverons le lieu idéal§Расскажите о ваших пожеланиях, и мы подберём подходящее место§告诉我们您的需求，我们将帮您找到合适的居所
 Chat with our team§Trò chuyện với đội ngũ§팀과 상담하기§Discuter avec notre équipe§Связаться с командой§联系我们的团队
-Stay. Work. Experience Vietnam.§Sống. Làm việc. Trải nghiệm Việt Nam.§베트남에서 머물고, 일하고, 체험하세요.§Séjournez. Travaillez. Vivez le Vietnam.§Живите. Работайте. Откройте Вьетнам.§住宿、工作、体验越南。
+Stay, work and experience Vietnam§Sống, làm việc và trải nghiệm Việt Nam§베트남에서 머물고, 일하고, 체험하세요§Séjournez, travaillez et vivez le Vietnam§Живите, работайте и откройте Вьетнам§住宿、工作、体验越南
 Explore§Khám phá§둘러보기§Explorer§Исследовать§探索
 Get in touch§Liên hệ§연락처§Contactez-nous§Контакты§联系
 Follow us§Theo dõi chúng tôi§팔로우하기§Suivez-nous§Подписывайтесь§关注我们
